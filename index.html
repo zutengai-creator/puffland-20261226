@@ -87,6 +87,18 @@ dialog#image-dialog{max-width:96vw;width:min(1160px,105vh);max-height:96dvh;over
     54%{transform:translateX(var(--open-x)) scale(.94,1.105)}
   }
 }
+
+.film-actions{display:flex;align-items:baseline;gap:30px;white-space:nowrap}
+#watch-film{display:inline-flex;align-items:center;gap:12px;pointer-events:auto;color:var(--ink);border-bottom:1px solid currentColor;text-decoration:none;font:500 14px/1.55 var(--sans);letter-spacing:.04em;padding-bottom:6px}
+#watch-film:before{content:'';width:0;height:0;border-top:6px solid transparent;border-bottom:6px solid transparent;border-left:9px solid currentColor}
+#film-dialog{max-width:96vw;width:min(1250px,144vh);background:var(--ink);color:white}
+#film-dialog video{display:block;width:100%;aspect-ratio:16/9;max-height:calc(90dvh - 64px);background:#102020;object-fit:contain}
+#film-dialog .film-controls{display:flex;align-items:center;justify-content:space-between;padding:9px 18px;font:400 13px/1.4 var(--sans)}
+#film-close{color:inherit;border:0;background:none;cursor:pointer;font:inherit;min-height:40px;min-width:44px}
+#film-dialog a{color:white;text-underline-offset:4px}
+@media(max-width:700px){.film-actions{gap:21px}#watch-film{font-size:13px;gap:9px;padding-bottom:4px}}
+@media(max-width:359px){.film-actions{gap:16px}#open-series span{margin-left:8px}}
+@media print{.film-actions{display:none}}
 </style>
 </head>
 <body id="top">
@@ -96,7 +108,7 @@ dialog#image-dialog{max-width:96vw;width:min(1160px,105vh);max-height:96dvh;over
   <g class="breath-right"><use href="#air-right"/></g>
 </svg></a><nav class="nav" aria-label="章节导航"><a href="#strategy">策略</a><a href="#audience">人群</a><a href="#air">空气</a><a href="#platform">定位</a><a href="#products">产品</a><a href="#story">故事</a><a href="#visual">视觉</a><button class="print-btn" type="button" onclick="window.print()">打印 / PDF</button></nav><details class="mobile-menu"><summary>阅读目录</summary><div class="menu-links"><a href="#strategy">01 策略判断</a><a href="#audience">02 人群与认同</a><a href="#air">03 空气与材料</a><a href="#platform">05 品牌平台</a><a href="#products">07 产品表达</a><a href="#story">09 品牌故事</a><a href="#visual">10 视觉系统</a><a href="#validation">12 验证路径</a><button class="print-btn" type="button" onclick="window.print()">打印 / 保存 PDF</button></div></details></div><div class="reading-progress" id="reading-progress"></div></header>
 <main>
-<div class="cover"><img src="assets/air03-hero.jpg" alt="银雾灰连帽短棉服搭配花灰立领上衣和抽绳长裤，模特迎风而立。" width="1774" height="887" fetchpriority="high" data-enlarge data-index="0" data-title="银雾短棉服" data-caption="蓬松的轮廓收在腰间，留下长裤自然垂落的线条。"><div class="cover-copy"><h1>收放自如，<br>自有尺度。</h1><p class="cover-sub">轻盈舒适的日常服饰。<br>给生活留一点空气。</p><button id="open-series" aria-haspopup="dialog" type="button">浏览系列图集<span aria-hidden="true">↗</span></button></div></div>
+<div class="cover"><img src="assets/air03-hero.jpg" alt="银雾灰连帽短棉服搭配花灰立领上衣和抽绳长裤，模特迎风而立。" width="1774" height="887" fetchpriority="high" data-enlarge data-index="0" data-title="银雾短棉服" data-caption="蓬松的轮廓收在腰间，留下长裤自然垂落的线条。"><div class="cover-copy"><h1>收放自如，<br>自有尺度。</h1><p class="cover-sub">轻盈舒适的日常服饰。<br>给生活留一点空气。</p><div class="film-actions"><button id="open-series" aria-haspopup="dialog" type="button">浏览系列图集<span aria-hidden="true">↗</span></button><a id="watch-film" aria-haspopup="dialog" href="puffland-89s.mp4">观看 89 秒讲解</a></div></div></div>
 <div class="container"><div class="cover-meta"><span>PUFFLAND · 品牌定位、产品价值与视觉表达体系</span><span>策略提案 V2.1 / 2026.12.26 · 图片均为 AI 设计概念</span></div>
 <div class="opening"><h2>把选择的尺度，<br>留给自己。</h2><p class="intro">经历过丰富的消费与生活之后，一群人开始更清楚自己的需要。他们珍惜质感，也珍惜舒服；拥有判断，愿意取舍；让穿着、时间与生活，回到适合自己的节奏。</p><p>PUFFLAND可以成为这群人的日常选择：以空气棉为核心，把轻盈、舒适、体面易搭与轻松打理做细，让“收放自如”成为可以穿在身上的体验。</p><p class="fine">阅读说明：本提案将用户提供的人群洞察、既有品牌资料、公开材料事实与顾问建议分别处理。人群规模、消费迁移、产品性能、价格带及商业结果尚未经研究验证。所有产品设计、标志与文案均为提案，性能数字不作为已证实卖点。</p></div>
 
@@ -139,6 +151,11 @@ dialog#image-dialog{max-width:96vw;width:min(1160px,105vh);max-height:96dvh;over
 <footer class="footer"><div class="brandlock"><span class="wordmark" style="font-size:22px">PUFFLAND</span><svg class="mark"><use href="#airmark"/></svg></div><p style="margin-top:20px">轻盈舒适，收放自如。<br>给生活留一点空气。</p><p>品牌策略与表达体系 · V2.1 / 2026.12.26<br>封面可浏览系列图集，点击正文图片可放大。浏览器打印可保存为 PDF。</p></footer></div>
 </main>
 <a class="backtop" href="#top" aria-label="返回封面">返回封面</a>
+<dialog id="film-dialog" aria-label="PUFFLAND 品牌讲解">
+  <div class="film-controls"><span>PUFFLAND　/　品牌讲解</span><button id="film-close" type="button" aria-label="关闭视频">关闭　×</button></div>
+  <video controls playsinline preload="none" aria-label="89 秒普通话品牌讲解，含中文字幕"></video>
+  <div class="film-controls"><span>01:29　·　普通话配音</span><a id="play-original" target="_blank" rel="noopener" href="puffland-89s.mp4">直接打开视频</a></div>
+</dialog>
 <dialog id="image-dialog" aria-label="PUFFLAND 系列概念图">
  <div class="gallery-top"><span>PUFFLAND &nbsp; / &nbsp; 系列图集</span><button id="dialog-close" aria-label="关闭图集" type="button">关闭 &nbsp;×</button></div>
  <img id="dialog-image" alt="">
@@ -218,5 +235,18 @@ headerMark.addEventListener('animationiteration', () => {
 homeLink.addEventListener('pointerenter',startBreathing);
 homeLink.addEventListener('focus',startBreathing);
 homeLink.addEventListener('click',startBreathing);
+const watchFilm = document.querySelector('#watch-film');
+const filmBox = document.querySelector('#film-dialog');
+const videoPlayer = filmBox.querySelector('video');
+watchFilm.addEventListener('click',e=>{
+  if(!filmBox.showModal || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+  e.preventDefault();
+  if(!videoPlayer.hasAttribute('src')) videoPlayer.src=watchFilm.href;
+  filmBox.showModal();
+  videoPlayer.play().catch(()=>{});
+});
+document.getElementById('film-close').addEventListener('click',()=>filmBox.close());
+filmBox.addEventListener('click',e=>{if(e.target===filmBox)filmBox.close()});
+filmBox.addEventListener('close',()=>{videoPlayer.pause();watchFilm.focus({preventScroll:true})});
 </script>
 </body></html>
